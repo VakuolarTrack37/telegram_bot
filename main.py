@@ -15,7 +15,7 @@ Hi there, I am EchoBot.
 I am here to echo your kind words back to you. Just say anything nice and I'll say the exact same thing to you!\
 """)
 
-@bot.message_handler(commands=['menu'])
+@bot.message_handler(commands=['random'])
 def send_random(message):
     bot.reply_to(message, random.randint(0,10))
 
